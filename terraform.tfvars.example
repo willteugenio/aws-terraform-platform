@@ -1,5 +1,5 @@
 # Copie para terraform.tfvars e ajuste. Nunca commite terraform.tfvars
-# com valores reais de conta — este arquivo é apenas um exemplo.
+# com valores reais de conta. Este arquivo é apenas um exemplo.
 project_name       = "willian-platform"
 environment        = "dev"
 aws_region         = "sa-east-1"
