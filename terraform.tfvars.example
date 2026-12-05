@@ -1,0 +1,12 @@
+# Copie para terraform.tfvars e ajuste. Nunca commite terraform.tfvars
+# com valores reais de conta — este arquivo é apenas um exemplo.
+project_name       = "willian-platform"
+environment        = "dev"
+aws_region         = "sa-east-1"
+vpc_cidr           = "10.0.0.0/16"
+az_count           = 2
+enable_nat_gateway = false
+container_image    = "public.ecr.aws/nginx/nginx:latest"
+container_port     = 80
+desired_count      = 1
+enable_alb         = true
